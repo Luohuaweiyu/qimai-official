@@ -1,0 +1,8 @@
+{
+  "qimai-official": {
+    "status": "active",
+    "skill": "企迈官方",
+    "version": "2.1.0",
+    "note": "作者下架时把 status 改为 revoked，已下载副本将停止服务。"
+  }
+}
